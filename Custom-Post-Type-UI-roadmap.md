@@ -8,7 +8,7 @@ Here is the current roadmap I have layed out for all currently filed issues. The
 * #94 Update constants.
 * #95 Show UI output fix
 
-### 0.8.2
+### 0.9
 * #24 multisite testing
 * #36 output already registered taxonomies, like done with CPTs
 * #45 confirm delete.
@@ -21,7 +21,7 @@ Here is the current roadmap I have layed out for all currently filed issues. The
 * #89 Get code revamp
 * #91 server2server moving
 
-### 0.8.3
+### 1.0
 * #18 content deletion option
 * #27 Genesis SEO fields
 * #42 tag cloud widget link issues
