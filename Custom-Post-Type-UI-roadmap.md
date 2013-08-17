@@ -1,12 +1,8 @@
-Here is the current roadmap I have layed out for all currently filed issues. The number at the start is the issue #.
+Here is the current roadmap I have layed out for all currently filed issues. The number at the start is the issue #. The issue will be removed as they get closed.
+
 
 ### 0.8.1
-* #61 show_admin_column
 * #70 triple check get code output for now
-* #82 finish map_meta_cap integration
-* #90 clear all warnings/notices/debug errors.
-* #94 Update constants.
-* #95 Show UI output fix
 
 ### 0.9
 * #24 multisite testing
