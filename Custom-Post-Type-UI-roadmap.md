@@ -23,6 +23,7 @@ Here is the current roadmap I have layed out for all currently filed issues. The
 * #42 tag cloud widget link issues
 * #57 example snippets
 * #63 retain inputs on error
+* #112 Check already registered CPTs/Taxes before final submit
 
 ### Future release
 * #52 Hide halves when not adding new, and editing instead.
