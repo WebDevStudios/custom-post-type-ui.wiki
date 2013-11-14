@@ -1,9 +1,5 @@
 Here is the current roadmap I have layed out for all currently filed issues. The number at the start is the issue #. The issue will be removed as they get closed.
 
-
-### 0.8.2
-* #110 with_front issues with boolean notation. False vs numeral.
-
 ### 0.9
 * #24 multisite testing
 * #36 output already registered taxonomies, like done with CPTs
