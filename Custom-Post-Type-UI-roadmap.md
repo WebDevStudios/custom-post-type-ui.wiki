@@ -1,28 +1,19 @@
 Here is the current roadmap I have layed out for all currently filed issues. The number at the start is the issue #. The issue will be removed as they get closed.
 
-### 0.9
-* #24 multisite testing
-* #36 output already registered taxonomies, like done with CPTs
-* #45 confirm delete.
-* #50 Class usage to reduce table markup output in core file. (code refactoring)
-* #60, #92 add taxonomy with_front, other parts for hierarchical taxes
-* #76 audit missing aspects from both register_post_type and register_taxonomy.
-* #78 labels issue
-* #84 supports = false param
-* #86 filters release
-* #89 Get code revamp
-* #91 server2server moving
-
-### 1.0
-* #18 content deletion option
-* #27 Genesis SEO fields
-* #42 tag cloud widget link issues
-* #57 example snippets
-* #63 retain inputs on error
-* #112 Check already registered CPTs/Taxes before final submit
+### 1.2
+* #322 Admin Screen heading tags (Accessibility related)
+* #316 WCAG Support (Accessibility related)
+* #313 Visual Composer related FAQ items
+* #311 register_taxonomy parameters
+* #294 harden up reserved slug conflicts.
+* #289 Import process hooks
+* #284 Individual Get Code spots in addition to "all"
+* #248 Help Tab/question bubble revamp.
+* #233 Custom query_var field.
+* #167 i18n support in get code output.
 
 ### Future release
-* #52 Hide halves when not adding new, and editing instead.
-* #62 update post_type column when renaming CPT
+* #18 content deletion option
+* #63 retain inputs on error
 * #68 Custom post statii
-* #87 option storing revision
+* #315 Travis CI support
