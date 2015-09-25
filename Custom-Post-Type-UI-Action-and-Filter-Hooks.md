@@ -1,5 +1,3 @@
-# Custom Post Type UI hooks.
-
 ## custom-post-type-ui.php
 
 ### Action hooks
