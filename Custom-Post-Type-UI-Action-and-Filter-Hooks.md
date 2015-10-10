@@ -399,3 +399,36 @@ Since: 1.1.0
 
 Fires before the listing of registered taxonomy data.
 
+## import_export.php
+
+### Filter hooks
+
+#### cptui_third_party_post_type_import
+
+Since: 1.2.0
+
+Filters the post type data to import.
+Allows third parties to provide their own data dump and import instead of going through our UI.
+
+Parameters:
+
+	bool $value Default to no data.
+
+Default Value:
+
+	false
+
+#### cptui_third_party_taxonomy_import
+
+Since: 1.2.0
+
+Filters the taxonomy data to import.
+Allows third parties to provide their own data dump and import instead of going through our UI.
+
+Parameters:
+
+	bool $value Default to no data.
+
+Default Value:
+
+	false
